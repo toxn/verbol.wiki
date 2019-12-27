@@ -15,7 +15,7 @@ with
     <else-clause> ::= "else" <expression> | ""
     <expression> ::= <single-value> | <composite-value>
     <single-value> ::= <constant> | <variable>
-    <composite-value> ::= <block> | <function> | <group> | <tuple> | <list> | <array> | <range>
+    <composite-value> ::= <block> | <verb> | <function> | <group> | <tuple> | <list> | <array> | <range>
     <block> ::= "{" <instructions> "}"
     <instructions> ::= <instruction> <instructions> | ""
         
