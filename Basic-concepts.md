@@ -7,7 +7,7 @@ All instructions have a value and must be separated by a single point.
 
 A program is in the form :
 
-    <instrutions> ::= <expression> "." <whitespace> <instructions> | ""
+    <instructions> ::= <expression> "." <whitespace> <instructions> | ""
 
 with
 
